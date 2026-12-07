@@ -1,0 +1,2 @@
+Minerals: quartz, plagioclase, alkali feldspar, mica, amphibole
+Rock name: granite

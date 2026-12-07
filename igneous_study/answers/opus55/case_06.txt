@@ -1,0 +1,2 @@
+Minerals: plagioclase, olivine, pyroxene
+Rock name: olivine basalt

@@ -1,0 +1,2 @@
+Minerals: plagioclase, alkali feldspar, quartz, mica, pyroxene
+Rock name: dacite

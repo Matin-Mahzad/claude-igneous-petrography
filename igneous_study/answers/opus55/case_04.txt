@@ -1,0 +1,2 @@
+Minerals: plagioclase, pyroxene, amphibole, mica
+Rock name: diabase

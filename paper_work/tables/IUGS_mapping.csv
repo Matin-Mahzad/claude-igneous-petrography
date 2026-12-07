@@ -1,0 +1,36 @@
+﻿Rock name (dataset),IUGS root name,IUGS compositional group,Setting,Essential mineral classes,Note
+biotite granite,granite,Granitoid / rhyolitoid–dacitoid,plutonic,"plagioclase, alkali feldspar, quartz, mica",
+charnockite,granite,Granitoid / rhyolitoid–dacitoid,plutonic,"plagioclase, alkali feldspar, quartz, pyroxene",orthopyroxene granite (Table 2.10)
+dacite,dacite,Granitoid / rhyolitoid–dacitoid,volcanic,"plagioclase, quartz",
+granite,granite,Granitoid / rhyolitoid–dacitoid,plutonic,"plagioclase, alkali feldspar, quartz",
+granite porphyry,granite,Granitoid / rhyolitoid–dacitoid,hypabyssal,"plagioclase, alkali feldspar, quartz",granite; 'porphyry' as textural qualifier
+granodiorite,granodiorite,Granitoid / rhyolitoid–dacitoid,plutonic,"plagioclase, alkali feldspar, quartz",
+muscovite granite,granite,Granitoid / rhyolitoid–dacitoid,plutonic,"plagioclase, alkali feldspar, quartz, mica",
+pegmatite,pegmatite,Granitoid / rhyolitoid–dacitoid,plutonic,–,
+perlite,perlite,Granitoid / rhyolitoid–dacitoid,volcanic,–,
+rhyolite,rhyolite,Granitoid / rhyolitoid–dacitoid,volcanic,"alkali feldspar, quartz",
+pyroxene monzonite porphyry,monzonite,Syenitoid / trachytoid,hypabyssal,"plagioclase, alkali feldspar, pyroxene",monzonite; 'porphyry' as textural qualifier
+quartz monzonite,quartz monzonite,Syenitoid / trachytoid,plutonic,"plagioclase, alkali feldspar, quartz",
+syenite,syenite,Syenitoid / trachytoid,plutonic,alkali feldspar,
+trachyandesite,trachyandesite,Syenitoid / trachytoid,volcanic,"plagioclase, alkali feldspar",
+trachyte,trachyte,Syenitoid / trachytoid,volcanic,alkali feldspar,
+nepheline syenite,nepheline syenite,Foid syenitoid / phonolitoid,plutonic,"alkali feldspar, feldspathoid",
+nosean phonolite,phonolite,Foid syenitoid / phonolitoid,volcanic,"alkali feldspar, feldspathoid",
+sodalite aegirine-augite syenite,sodalite syenite,Foid syenitoid / phonolitoid,plutonic,"alkali feldspar, feldspathoid, pyroxene",
+nephelinite,nephelinite,Foidolite / foiditoid,volcanic,"feldspathoid, pyroxene",
+hornblende andesite,andesite,Dioritoid / andesitoid,volcanic,"plagioclase, amphibole",
+quartz diorite,quartz diorite,Dioritoid / andesitoid,plutonic,"plagioclase, quartz",
+diabase,dolerite,Gabbroid / basaltoid,hypabyssal,"plagioclase, pyroxene","dolerite (synonym; Le Maitre et al. 2002, p. 5)"
+gabbronorite,gabbronorite,Gabbroid / basaltoid,plutonic,"plagioclase, pyroxene",
+olivine basalt,basalt,Gabbroid / basaltoid,volcanic,"plagioclase, pyroxene, olivine",
+olivine dolerite,dolerite,Gabbroid / basaltoid,hypabyssal,"plagioclase, pyroxene, olivine",
+tholeiitic basalt,basalt,Gabbroid / basaltoid,volcanic,"plagioclase, pyroxene",
+anorthosite,anorthosite,Anorthosite,plutonic,plagioclase,
+dunite,dunite,Peridotite (M ≥ 90),plutonic,olivine,
+lherzolite,pyroxene peridotite,Peridotite (M ≥ 90),plutonic,"pyroxene, olivine",pyroxene-peridotite field (Fig. 2.9)
+pyroxene peridotite,pyroxene peridotite,Peridotite (M ≥ 90),plutonic,"pyroxene, olivine",
+glassy olivine pyroxenite,pyroxenite,Pyroxenite (M ≥ 90),volcanic,"pyroxene, olivine",
+titanaugite pyroxenite,pyroxenite,Pyroxenite (M ≥ 90),plutonic,pyroxene,
+minette,minette,Lamprophyre,hypabyssal,"alkali feldspar, mica",
+spessartite,spessartite,Lamprophyre,hypabyssal,"plagioclase, amphibole",
+kimberlite,kimberlite,Kimberlite,hypabyssal,olivine,

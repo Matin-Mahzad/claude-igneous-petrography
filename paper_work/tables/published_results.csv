@@ -1,0 +1,10 @@
+﻿Study,Method,Training on these data,Evaluation split,Task,Accuracy (%)
+Zeng et al. 2026,"4 CNNs (VGG16, ResNet50, InceptionV3, EfficientNetB0)",supervised,image-level 8:1:1,108 lithologies,87.1–96.2
+Zeng et al. 2026,4 CNNs,supervised,"thin-section-wise, 3-fold",100 lithologies,50.4–58.2
+Zeng et al. 2026,"InceptionV3, predictions pooled",supervised,"thin-section-wise, 3-fold",3 rock families,85.6
+Zeng et al. 2026,CN-CLIP (best variant),contrastive fine-tuning,image-level 8:1:1 hold-out,10 / 4 candidate names,77.7 / 90.6
+Zeng et al. 2026,CN-CLIP (best variant),contrastive fine-tuning,image-level 8:1:1 hold-out,"major mineral, 10 / 4 candidates",40.1 / 66.5
+Wei et al. 2026,HFANet,supervised,image-level 70:15:15,6 igneous groups,91.5
+Yan 2026,XPP,self-supervised + 1 labelled shot,cross-slide episodes,5-way 1-shot,89.3
+This study,Claude Opus 5.5,none,one unseen section per rock type,35 names / IUGS group / major mineral (8),54.3 / 71.4 / 60.0
+This study,Claude Sonnet 5.5,none,one unseen section per rock type,35 names / IUGS group / major mineral (8),31.4 / 60.0 / 51.4

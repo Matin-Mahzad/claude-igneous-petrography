@@ -1,0 +1,13 @@
+﻿Stage,Sections,Note
+Igneous thin sections in the source,120,"40 type entries, 39 distinct rock names"
+"  excluded: mineral not assignable to one class (e.g. generic feldspar, chloritised pyroxene, pseudoleucite)",9,"pseudoleucite phonolite, spherulitic rhyolite, spilite"
+"  excluded: mineral outside the eight classes (ilmenite; calcite, apatite)",6,"calcite carbonatite, diabase"
+  excluded: mineral without a modal percentage,4,"spessartite, spherulitic rhyolite"
+  excluded: rock name inconsistent with section ID,1,biotite granite
+  excluded: no mineral record,1,tholeiitic basalt
+  excluded: photograph IDs belong to another section,1,spherulitic rhyolite
+  excluded: required frame missing,1,spherulitic rhyolite
+Excluded sections (any reason; reasons can co-occur),18,
+Eligible sections,102,
+Rock names with no eligible section,4,"spilite, spherulitic rhyolite, pseudoleucite phonolite, calcite carbonatite"
+Cases (lowest catalogue number per rock name),35,

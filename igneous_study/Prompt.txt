@@ -1,0 +1,11 @@
+You will receive 3 images of ONE rock thin section, all showing the same field of view, in this fixed order:
+1. Plane-polarized light (PPL, analyzer out)
+2. Crossed polars (XPL) at stage position 0°
+3. Crossed polars (XPL) with the stage rotated 45°
+
+Identify the minerals and name the rock.
+
+Reply in exactly this structure, nothing else:
+
+Minerals: <choose from: plagioclase, alkali feldspar, quartz, mica, pyroxene, amphibole, olivine, feldspathoid>, most to least abundant
+Rock name: <choose one from: anorthosite, biotite granite, charnockite, dacite, diabase, dunite, gabbronorite, glassy olivine pyroxenite, granite, granite porphyry, granodiorite, hornblende andesite, kimberlite, lherzolite, minette, muscovite granite, nepheline syenite, nephelinite, nosean phonolite, olivine basalt, olivine dolerite, pegmatite, perlite, pyroxene monzonite porphyry, pyroxene peridotite, quartz diorite, quartz monzonite, rhyolite, sodalite aegirine-augite syenite, spessartite, syenite, tholeiitic basalt, titanaugite pyroxenite, trachyandesite, trachyte>

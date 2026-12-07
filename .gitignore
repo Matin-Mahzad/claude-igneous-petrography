@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# source photomicrographs are distributed by Science Data Bank, not by this repository
+igneous_study/igneous_images/
+igneous_study/blind_study/cases/
+igneous_study/blind_study/zips/
+*.rar
+
+# source dataset slide table: download from Science Data Bank, do not commit
+igneous_study/igneous_slide_info.xlsx

@@ -1,0 +1,2 @@
+Minerals: plagioclase, quartz, alkali feldspar, amphibole
+Rock name: dacite

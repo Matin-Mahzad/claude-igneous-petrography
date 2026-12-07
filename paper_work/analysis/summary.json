@@ -1,0 +1,962 @@
+{
+ "n_cases": 35,
+ "chance": {
+  "L1_exact": 0.02857142857142857,
+  "L2_root": 0.05142857142857142,
+  "L3_group": 0.1493877551020408,
+  "setting_ok": 0.37469387755102046,
+  "series_ok": 0.21142857142857144
+ },
+ "models": {
+  "opus": {
+   "L1_exact": {
+    "k": 19,
+    "p": 0.5428571428571428,
+    "lo": 0.3818972495098324,
+    "hi": 0.6953398081704248
+   },
+   "L2_root": {
+    "k": 22,
+    "p": 0.6285714285714286,
+    "lo": 0.4633693671638196,
+    "hi": 0.7683418058769521
+   },
+   "L3_group": {
+    "k": 25,
+    "p": 0.7142857142857143,
+    "lo": 0.5494506500237067,
+    "hi": 0.8367346383775797
+   },
+   "setting_ok": {
+    "k": 30,
+    "p": 0.8571428571428571,
+    "lo": 0.7062444577337144,
+    "hi": 0.9373976896017628
+   },
+   "series_ok": {
+    "k": 25,
+    "p": 0.7142857142857143,
+    "lo": 0.5494506500237067,
+    "hi": 0.8367346383775797
+   },
+   "top1": {
+    "k": 21,
+    "p": 0.6,
+    "lo": 0.43572708888651385,
+    "hi": 0.7444927123674197
+   },
+   "exact_set": {
+    "k": 11,
+    "p": 0.3142857142857143,
+    "lo": 0.18550844594159555,
+    "hi": 0.4797976374439563
+   },
+   "self_consistent": {
+    "k": 35,
+    "p": 1.0,
+    "lo": 0.901099006269668,
+    "hi": 1.0
+   },
+   "precision": {
+    "mean": 0.7538095238095238,
+    "lo": 0.6714285714285714,
+    "hi": 0.8333333333333333
+   },
+   "recall": {
+    "mean": 0.8504761904761905,
+    "lo": 0.7704761904761904,
+    "hi": 0.9233333333333332
+   },
+   "F1": {
+    "mean": 0.7800000000000001,
+    "lo": 0.7055317460317461,
+    "hi": 0.8484353741496597
+   },
+   "jaccard": {
+    "mean": 0.69,
+    "lo": 0.6,
+    "hi": 0.7752380952380952
+   },
+   "precision_major_only": {
+    "mean": 0.7204761904761905,
+    "lo": 0.637142857142857,
+    "hi": 0.8
+   },
+   "qf_conflict": 0,
+   "mean_listed": 3.085714285714286,
+   "mean_truth": 2.6857142857142855,
+   "error_types": {
+    "correct": 19,
+    "other compositional group": 10,
+    "same root name": 3,
+    "same group, other root": 2,
+    "same group, other grain size": 1
+   }
+  },
+  "sonnet": {
+   "L1_exact": {
+    "k": 11,
+    "p": 0.3142857142857143,
+    "lo": 0.18550844594159555,
+    "hi": 0.4797976374439563
+   },
+   "L2_root": {
+    "k": 14,
+    "p": 0.4,
+    "lo": 0.2555072876325803,
+    "hi": 0.5642729111134861
+   },
+   "L3_group": {
+    "k": 21,
+    "p": 0.6,
+    "lo": 0.43572708888651385,
+    "hi": 0.7444927123674197
+   },
+   "setting_ok": {
+    "k": 29,
+    "p": 0.8285714285714286,
+    "lo": 0.6731771756129996,
+    "hi": 0.9189735999356394
+   },
+   "series_ok": {
+    "k": 20,
+    "p": 0.5714285714285714,
+    "lo": 0.4085741102297311,
+    "hi": 0.7201543192373643
+   },
+   "top1": {
+    "k": 18,
+    "p": 0.5142857142857142,
+    "lo": 0.3556880448212799,
+    "hi": 0.6700576410721392
+   },
+   "exact_set": {
+    "k": 8,
+    "p": 0.22857142857142856,
+    "lo": 0.12065879772769536,
+    "hi": 0.3901731702973419
+   },
+   "self_consistent": {
+    "k": 33,
+    "p": 0.9428571428571428,
+    "lo": 0.8139294244104802,
+    "hi": 0.9841868382855115
+   },
+   "precision": {
+    "mean": 0.6214285714285714,
+    "lo": 0.5290476190476191,
+    "hi": 0.7109642857142856
+   },
+   "recall": {
+    "mean": 0.8452380952380952,
+    "lo": 0.7571428571428571,
+    "hi": 0.9214285714285714
+   },
+   "F1": {
+    "mean": 0.6964852607709751,
+    "lo": 0.6109727891156463,
+    "hi": 0.7757602040816327
+   },
+   "jaccard": {
+    "mean": 0.5880952380952381,
+    "lo": 0.4923809523809524,
+    "hi": 0.6819047619047619
+   },
+   "precision_major_only": {
+    "mean": 0.611904761904762,
+    "lo": 0.5223809523809523,
+    "hi": 0.6995238095238095
+   },
+   "qf_conflict": 0,
+   "mean_listed": 3.742857142857143,
+   "mean_truth": 2.6857142857142855,
+   "error_types": {
+    "other compositional group": 14,
+    "correct": 11,
+    "same group, other root": 4,
+    "same root name": 3,
+    "same group, other grain size": 3
+   }
+  }
+ },
+ "paired": {
+  "L1_exact": {
+   "both": 8,
+   "opus_only": 11,
+   "sonnet_only": 3,
+   "neither": 13,
+   "p_exact": 0.057373046875
+  },
+  "L2_root": {
+   "both": 13,
+   "opus_only": 9,
+   "sonnet_only": 1,
+   "neither": 12,
+   "p_exact": 0.021484375
+  },
+  "L3_group": {
+   "both": 20,
+   "opus_only": 5,
+   "sonnet_only": 1,
+   "neither": 9,
+   "p_exact": 0.21875
+  },
+  "setting_ok": {
+   "both": 25,
+   "opus_only": 5,
+   "sonnet_only": 4,
+   "neither": 1,
+   "p_exact": 1.0
+  },
+  "F1": {
+   "mean_diff": 0.08351473922902498,
+   "lo": -0.0012267573696144913,
+   "hi": 0.17739455782312927,
+   "wilcoxon_W": 65.0,
+   "wilcoxon_p": 0.07912398315762122,
+   "n_nonzero": 21
+  }
+ },
+ "truth": {
+  "case_01": {
+   "name": "pyroxene monzonite porphyry",
+   "major": [
+    "alkali feldspar",
+    "amphibole",
+    "plagioclase",
+    "pyroxene"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "amphibole",
+    "plagioclase",
+    "pyroxene"
+   ],
+   "pct": {
+    "plagioclase": 45.0,
+    "alkali feldspar": 30.0,
+    "pyroxene": 7.0,
+    "amphibole": 1.0
+   },
+   "series": "intermediate",
+   "magmatism": "intrusive",
+   "thin_section": "火11辉石二长斑岩1",
+   "matrix_cn": "长石与辉石等细晶15%"
+  },
+  "case_02": {
+   "name": "trachyandesite",
+   "major": [
+    "alkali feldspar",
+    "plagioclase",
+    "quartz"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "plagioclase",
+    "quartz"
+   ],
+   "pct": {
+    "alkali feldspar": 10.0,
+    "plagioclase": 10.0,
+    "quartz": 5.0
+   },
+   "series": "intermediate",
+   "magmatism": "volcanic",
+   "thin_section": "火14粗安岩1",
+   "matrix_cn": "隐晶质75%"
+  },
+  "case_03": {
+   "name": "anorthosite",
+   "major": [
+    "plagioclase",
+    "pyroxene"
+   ],
+   "recorded": [
+    "plagioclase",
+    "pyroxene"
+   ],
+   "pct": {
+    "plagioclase": 98.0,
+    "pyroxene": 2.0
+   },
+   "series": "ultramafic",
+   "magmatism": "intrusive",
+   "thin_section": "火6斜长岩1",
+   "matrix_cn": "nan"
+  },
+  "case_04": {
+   "name": "nepheline syenite",
+   "major": [
+    "alkali feldspar",
+    "amphibole",
+    "feldspathoid"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "amphibole",
+    "feldspathoid"
+   ],
+   "pct": {
+    "alkali feldspar": 70.0,
+    "feldspathoid": 25.0,
+    "amphibole": 5.0
+   },
+   "series": "alkaline",
+   "magmatism": "intrusive",
+   "thin_section": "火22霞石正长岩1",
+   "matrix_cn": "nan"
+  },
+  "case_05": {
+   "name": "syenite",
+   "major": [
+    "alkali feldspar",
+    "mica"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "mica"
+   ],
+   "pct": {
+    "alkali feldspar": 97.0,
+    "mica": 3.0
+   },
+   "series": "intermediate",
+   "magmatism": "intrusive",
+   "thin_section": "火34正长岩1",
+   "matrix_cn": "nan"
+  },
+  "case_06": {
+   "name": "nephelinite",
+   "major": [
+    "feldspathoid",
+    "pyroxene"
+   ],
+   "recorded": [
+    "feldspathoid",
+    "pyroxene"
+   ],
+   "pct": {
+    "feldspathoid": 10.0,
+    "pyroxene": 10.0
+   },
+   "series": "alkaline",
+   "magmatism": "volcanic",
+   "thin_section": "火24霞石岩1",
+   "matrix_cn": "霞石等隐晶质80%"
+  },
+  "case_07": {
+   "name": "olivine basalt",
+   "major": [
+    "olivine",
+    "plagioclase",
+    "pyroxene"
+   ],
+   "recorded": [
+    "olivine",
+    "plagioclase",
+    "pyroxene"
+   ],
+   "pct": {
+    "pyroxene": 15.0,
+    "plagioclase": 10.0,
+    "olivine": 5.0
+   },
+   "series": "mafic",
+   "magmatism": "volcanic",
+   "thin_section": "火32橄榄玄武岩1",
+   "matrix_cn": "斜长石、辉石等隐晶质或玻璃质70%"
+  },
+  "case_08": {
+   "name": "granite porphyry",
+   "major": [
+    "alkali feldspar",
+    "amphibole",
+    "mica",
+    "plagioclase",
+    "quartz"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "amphibole",
+    "mica",
+    "plagioclase",
+    "quartz"
+   ],
+   "pct": {
+    "quartz": 40.0,
+    "alkali feldspar": 35.0,
+    "plagioclase": 15.0,
+    "mica": 4.0,
+    "amphibole": 3.0
+   },
+   "series": "acid",
+   "magmatism": "intrusive",
+   "thin_section": "火18花岗斑岩1",
+   "matrix_cn": "nan"
+  },
+  "case_09": {
+   "name": "dunite",
+   "major": [
+    "olivine"
+   ],
+   "recorded": [
+    "olivine"
+   ],
+   "pct": {
+    "olivine": 98.0
+   },
+   "series": "ultramafic",
+   "magmatism": "intrusive",
+   "thin_section": "火28纯橄岩1",
+   "matrix_cn": "nan"
+  },
+  "case_10": {
+   "name": "muscovite granite",
+   "major": [
+    "alkali feldspar",
+    "mica",
+    "plagioclase",
+    "quartz"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "mica",
+    "plagioclase",
+    "quartz"
+   ],
+   "pct": {
+    "alkali feldspar": 35.0,
+    "plagioclase": 30.0,
+    "quartz": 20.0,
+    "mica": 15.0
+   },
+   "series": "acid",
+   "magmatism": "intrusive",
+   "thin_section": "火26白云母花岗岩1",
+   "matrix_cn": "nan"
+  },
+  "case_11": {
+   "name": "granodiorite",
+   "major": [
+    "alkali feldspar",
+    "amphibole",
+    "mica",
+    "plagioclase",
+    "quartz"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "amphibole",
+    "mica",
+    "plagioclase",
+    "quartz"
+   ],
+   "pct": {
+    "plagioclase": 50.0,
+    "quartz": 21.0,
+    "alkali feldspar": 15.0,
+    "amphibole": 5.0,
+    "mica": 4.0
+   },
+   "series": "acid",
+   "magmatism": "intrusive",
+   "thin_section": "火16花岗闪长岩1",
+   "matrix_cn": "nan"
+  },
+  "case_12": {
+   "name": "sodalite aegirine-augite syenite",
+   "major": [
+    "alkali feldspar",
+    "amphibole",
+    "feldspathoid",
+    "pyroxene"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "amphibole",
+    "feldspathoid",
+    "pyroxene"
+   ],
+   "pct": {
+    "alkali feldspar": 73.0,
+    "pyroxene": 15.0,
+    "amphibole": 5.0,
+    "feldspathoid": 5.0
+   },
+   "series": "alkaline",
+   "magmatism": "intrusive",
+   "thin_section": "火12方钠霓辉正长岩1",
+   "matrix_cn": "nan"
+  },
+  "case_13": {
+   "name": "hornblende andesite",
+   "major": [
+    "amphibole",
+    "plagioclase"
+   ],
+   "recorded": [
+    "amphibole",
+    "plagioclase"
+   ],
+   "pct": {
+    "plagioclase": 10.0,
+    "amphibole": 10.0
+   },
+   "series": "intermediate",
+   "magmatism": "volcanic",
+   "thin_section": "火13角闪安山岩1",
+   "matrix_cn": "隐晶质、玻璃质80%"
+  },
+  "case_14": {
+   "name": "pyroxene peridotite",
+   "major": [
+    "olivine",
+    "pyroxene"
+   ],
+   "recorded": [
+    "olivine",
+    "pyroxene"
+   ],
+   "pct": {
+    "olivine": 65.0,
+    "pyroxene": 35.0
+   },
+   "series": "ultramafic",
+   "magmatism": "intrusive",
+   "thin_section": "火29辉石橄榄岩1",
+   "matrix_cn": "nan"
+  },
+  "case_15": {
+   "name": "quartz diorite",
+   "major": [
+    "amphibole",
+    "plagioclase",
+    "quartz"
+   ],
+   "recorded": [
+    "amphibole",
+    "plagioclase",
+    "quartz"
+   ],
+   "pct": {
+    "plagioclase": 72.0,
+    "amphibole": 15.0,
+    "quartz": 10.0
+   },
+   "series": "intermediate",
+   "magmatism": "intrusive",
+   "thin_section": "火10石英闪长岩1",
+   "matrix_cn": "nan"
+  },
+  "case_16": {
+   "name": "dacite",
+   "major": [
+    "plagioclase",
+    "quartz"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "plagioclase",
+    "quartz"
+   ],
+   "pct": {
+    "plagioclase": 7.0,
+    "quartz": 3.0
+   },
+   "series": "acid",
+   "magmatism": "volcanic",
+   "thin_section": "火21英安岩1",
+   "matrix_cn": "长石、石英隐晶质90%"
+  },
+  "case_17": {
+   "name": "quartz monzonite",
+   "major": [
+    "alkali feldspar",
+    "mica",
+    "plagioclase",
+    "quartz"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "mica",
+    "plagioclase",
+    "quartz"
+   ],
+   "pct": {
+    "alkali feldspar": 45.0,
+    "plagioclase": 35.0,
+    "quartz": 17.0,
+    "mica": 2.0
+   },
+   "series": "intermediate",
+   "magmatism": "intrusive",
+   "thin_section": "火33石英二长岩1",
+   "matrix_cn": "nan"
+  },
+  "case_18": {
+   "name": "olivine dolerite",
+   "major": [
+    "olivine",
+    "plagioclase",
+    "pyroxene"
+   ],
+   "recorded": [
+    "olivine",
+    "plagioclase",
+    "pyroxene"
+   ],
+   "pct": {
+    "plagioclase": 65.0,
+    "pyroxene": 10.0,
+    "olivine": 5.0
+   },
+   "series": "mafic",
+   "magmatism": "volcanic",
+   "thin_section": "火7橄榄粒玄岩1",
+   "matrix_cn": "暗色矿物、斜长石等隐晶质20%"
+  },
+  "case_19": {
+   "name": "pegmatite",
+   "major": [
+    "alkali feldspar",
+    "quartz"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "quartz"
+   ],
+   "pct": {
+    "quartz": 65.0,
+    "alkali feldspar": 34.0
+   },
+   "series": "acid",
+   "magmatism": "intrusive",
+   "thin_section": "火27伟晶岩1",
+   "matrix_cn": "nan"
+  },
+  "case_20": {
+   "name": "lherzolite",
+   "major": [
+    "olivine",
+    "pyroxene"
+   ],
+   "recorded": [
+    "olivine",
+    "pyroxene"
+   ],
+   "pct": {
+    "olivine": 65.0,
+    "pyroxene": 34.0
+   },
+   "series": "ultramafic",
+   "magmatism": "intrusive",
+   "thin_section": "火1二辉橄榄岩1",
+   "matrix_cn": "nan"
+  },
+  "case_21": {
+   "name": "minette",
+   "major": [
+    "mica"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "mica"
+   ],
+   "pct": {
+    "mica": 25.0
+   },
+   "series": "alkaline",
+   "magmatism": "intrusive",
+   "thin_section": "火38云煌岩1",
+   "matrix_cn": "碱性长石70%"
+  },
+  "case_22": {
+   "name": "trachyte",
+   "major": [
+    "alkali feldspar"
+   ],
+   "recorded": [
+    "alkali feldspar"
+   ],
+   "pct": {
+    "alkali feldspar": 10.0
+   },
+   "series": "intermediate",
+   "magmatism": "volcanic",
+   "thin_section": "火15粗面岩1",
+   "matrix_cn": "隐晶质90%"
+  },
+  "case_23": {
+   "name": "perlite",
+   "major": [
+    "alkali feldspar",
+    "quartz"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "quartz"
+   ],
+   "pct": {
+    "alkali feldspar": 15.0,
+    "quartz": 5.0
+   },
+   "series": "acid",
+   "magmatism": "volcanic",
+   "thin_section": "火20珍珠岩1",
+   "matrix_cn": "玻璃质80%"
+  },
+  "case_24": {
+   "name": "kimberlite",
+   "major": [
+    "mica",
+    "olivine",
+    "pyroxene"
+   ],
+   "recorded": [
+    "mica",
+    "olivine",
+    "pyroxene"
+   ],
+   "pct": {
+    "olivine": 25.0,
+    "pyroxene": 15.0,
+    "mica": 10.0
+   },
+   "series": "ultramafic",
+   "magmatism": "intrusive",
+   "thin_section": "火3金伯利岩1",
+   "matrix_cn": "隐晶质40%"
+  },
+  "case_25": {
+   "name": "biotite granite",
+   "major": [
+    "alkali feldspar",
+    "mica",
+    "plagioclase",
+    "quartz"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "mica",
+    "plagioclase",
+    "quartz"
+   ],
+   "pct": {
+    "alkali feldspar": 38.0,
+    "quartz": 30.0,
+    "plagioclase": 20.0,
+    "mica": 10.0
+   },
+   "series": "acid",
+   "magmatism": "intrusive",
+   "thin_section": "火35黑云母花岗岩1",
+   "matrix_cn": "nan"
+  },
+  "case_26": {
+   "name": "titanaugite pyroxenite",
+   "major": [
+    "pyroxene"
+   ],
+   "recorded": [
+    "pyroxene"
+   ],
+   "pct": {
+    "pyroxene": 95.0
+   },
+   "series": "mafic",
+   "magmatism": "intrusive",
+   "thin_section": "火30钛辉石岩1",
+   "matrix_cn": "nan"
+  },
+  "case_27": {
+   "name": "nosean phonolite",
+   "major": [
+    "alkali feldspar",
+    "feldspathoid",
+    "pyroxene"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "feldspathoid",
+    "pyroxene"
+   ],
+   "pct": {
+    "alkali feldspar": 10.0,
+    "feldspathoid": 8.0,
+    "pyroxene": 2.0
+   },
+   "series": "alkaline",
+   "magmatism": "volcanic",
+   "thin_section": "火23黝方石响岩1",
+   "matrix_cn": "隐晶质80%"
+  },
+  "case_28": {
+   "name": "gabbronorite",
+   "major": [
+    "plagioclase",
+    "pyroxene"
+   ],
+   "recorded": [
+    "plagioclase",
+    "pyroxene"
+   ],
+   "pct": {
+    "pyroxene": 72.0,
+    "plagioclase": 25.0
+   },
+   "series": "mafic",
+   "magmatism": "intrusive",
+   "thin_section": "火4苏长辉长岩1",
+   "matrix_cn": "nan"
+  },
+  "case_29": {
+   "name": "spessartite",
+   "major": [
+    "amphibole",
+    "plagioclase"
+   ],
+   "recorded": [
+    "amphibole",
+    "plagioclase"
+   ],
+   "pct": {
+    "plagioclase": 65.0,
+    "amphibole": 32.0
+   },
+   "series": "mafic",
+   "magmatism": "intrusive",
+   "thin_section": "火25闪斜煌岩1",
+   "matrix_cn": "nan"
+  },
+  "case_30": {
+   "name": "diabase",
+   "major": [
+    "mica",
+    "plagioclase",
+    "pyroxene"
+   ],
+   "recorded": [
+    "mica",
+    "plagioclase",
+    "pyroxene"
+   ],
+   "pct": {
+    "plagioclase": 73.0,
+    "pyroxene": 15.0,
+    "mica": 10.0
+   },
+   "series": "mafic",
+   "magmatism": "intrusive",
+   "thin_section": "火5辉绿岩1",
+   "matrix_cn": "nan"
+  },
+  "case_31": {
+   "name": "charnockite",
+   "major": [
+    "alkali feldspar",
+    "plagioclase",
+    "pyroxene",
+    "quartz"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "plagioclase",
+    "pyroxene",
+    "quartz"
+   ],
+   "pct": {
+    "alkali feldspar": 45.0,
+    "quartz": 35.0,
+    "plagioclase": 10.0,
+    "pyroxene": 8.0
+   },
+   "series": "acid",
+   "magmatism": "intrusive",
+   "thin_section": "火39紫苏花岗岩1",
+   "matrix_cn": "nan"
+  },
+  "case_32": {
+   "name": "granite",
+   "major": [
+    "alkali feldspar",
+    "mica",
+    "plagioclase",
+    "quartz"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "mica",
+    "plagioclase",
+    "quartz"
+   ],
+   "pct": {
+    "alkali feldspar": 35.0,
+    "quartz": 33.0,
+    "plagioclase": 25.0,
+    "mica": 4.0
+   },
+   "series": "acid",
+   "magmatism": "intrusive",
+   "thin_section": "火17花岗岩1",
+   "matrix_cn": "nan"
+  },
+  "case_33": {
+   "name": "rhyolite",
+   "major": [
+    "alkali feldspar",
+    "quartz"
+   ],
+   "recorded": [
+    "alkali feldspar",
+    "plagioclase",
+    "quartz"
+   ],
+   "pct": {
+    "alkali feldspar": 8.0,
+    "quartz": 2.0
+   },
+   "series": "acid",
+   "magmatism": "volcanic",
+   "thin_section": "火19流纹岩1",
+   "matrix_cn": "长石、石英隐晶质90%"
+  },
+  "case_34": {
+   "name": "glassy olivine pyroxenite",
+   "major": [
+    "olivine",
+    "pyroxene"
+   ],
+   "recorded": [
+    "olivine",
+    "pyroxene"
+   ],
+   "pct": {
+    "pyroxene": 10.0,
+    "olivine": 5.0
+   },
+   "series": "ultramafic",
+   "magmatism": "volcanic",
+   "thin_section": "火2玻基橄辉岩1",
+   "matrix_cn": "玻璃质85%"
+  },
+  "case_35": {
+   "name": "tholeiitic basalt",
+   "major": [
+    "plagioclase",
+    "pyroxene"
+   ],
+   "recorded": [
+    "plagioclase",
+    "pyroxene"
+   ],
+   "pct": {
+    "plagioclase": 35.0,
+    "pyroxene": 15.0
+   },
+   "series": "mafic",
+   "magmatism": "volcanic",
+   "thin_section": "火8拉斑玄武岩1",
+   "matrix_cn": "辉石、斜长石等隐晶质50%"
+  }
+ }
+}

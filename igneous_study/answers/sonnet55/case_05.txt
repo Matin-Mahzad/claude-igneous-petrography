@@ -1,0 +1,2 @@
+Minerals: alkali feldspar, plagioclase, mica, quartz
+Rock name: syenite

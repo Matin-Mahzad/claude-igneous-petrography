@@ -1,0 +1,2 @@
+Minerals: olivine
+Rock name: dunite
